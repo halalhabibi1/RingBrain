@@ -217,7 +217,14 @@ simulated.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). You can use, copy, modify and share this code,
-including commercially, as long as you keep the copyright and licence notice.
+RingBrain Noncommercial License — see [LICENSE](LICENSE).
+
+You can use, copy, edit, improve and share this project for free,
+noncommercial purposes. You cannot sell it, charge for it, or use it
+commercially (for example as a paid product/service, or in a business to make
+money) without written permission from the copyright holder first. This is
+my hard work — build on it, make it better, share your improvements under
+the same noncommercial terms, and keep the copyright and licence notice.
+
 Third-party components keep their own licences; see
 `twin-caller-v3/THIRD_PARTY.md`.
